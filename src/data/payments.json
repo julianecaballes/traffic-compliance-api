@@ -1,0 +1,13 @@
+[
+  {
+    "payment_id": "PAY-88921",
+    "violation_id": "VIO-2025-00124",
+    "amount": 1500,
+    "payment_method": "online",
+    "payment_source": "GCASH",
+    "payment_reference": "GCASH-882193",
+    "payment_date": "2025-01-21",
+    "payment_status": "confirmed"
+  }
+]
+

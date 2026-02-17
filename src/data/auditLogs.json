@@ -1,0 +1,14 @@
+[
+  {
+    "violation_id": "VIO-2025-00123",
+    "events": [
+      {
+        "action": "encoded",
+        "performed_by": "TRAFFIC-CLERK-021",
+        "timestamp": "2025-02-13T10:12:44+08:00",
+        "source": "manual_ticket"
+      }
+    ]
+  }
+]
+

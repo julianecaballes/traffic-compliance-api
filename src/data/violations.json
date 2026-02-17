@@ -1,0 +1,29 @@
+[
+  {
+    "violation_id": "VIO-2025-00123",
+    "driver_id": "DRV-10293",
+    "vehicle_plate_number": "ABC1234",
+    "violation_code": "SPD-001",
+    "violation_description": "Overspeeding",
+    "ordinance_reference": "Calamba City Traffic Code",
+    "issuing_unit": "Calamba City Traffic Office",
+    "date_issued": "2025-02-12",
+    "location": "Calamba City",
+    "issuance_type": "manual",
+    "status": "unpaid"
+  },
+  {
+    "violation_id": "VIO-2025-00124",
+    "driver_id": "DRV-10293",
+    "vehicle_plate_number": "ABC1234",
+    "violation_code": "SIG-004",
+    "violation_description": "Disregarding traffic sign",
+    "ordinance_reference": "Calamba City Traffic Code",
+    "issuing_unit": "Calamba City Traffic Office",
+    "date_issued": "2025-01-20",
+    "location": "Calamba City",
+    "issuance_type": "digital",
+    "status": "resolved"
+  }
+]
+
