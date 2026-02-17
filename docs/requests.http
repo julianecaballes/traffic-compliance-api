@@ -1,0 +1,44 @@
+@baseUrl = http://localhost:3000
+
+### Home
+GET {{baseUrl}}/
+
+### Health
+GET {{baseUrl}}/health
+
+### Violations (list)
+GET {{baseUrl}}/violations
+
+### Violations (filter + pagination)
+GET {{baseUrl}}/violations?status=unpaid&limit=5&offset=0
+
+### Violation (by id)
+GET {{baseUrl}}/violations/VIO-2025-00123
+
+### Violation audit log
+GET {{baseUrl}}/violations/VIO-2025-00123/audit-log
+
+### Payments (list)
+GET {{baseUrl}}/payments
+
+### Payments (filter)
+GET {{baseUrl}}/payments?payment_status=confirmed
+
+### Payment (by id)
+GET {{baseUrl}}/payments/PAY-88921
+
+### Driver violations
+GET {{baseUrl}}/drivers/DRV-10293/violations
+
+### Driver summary
+GET {{baseUrl}}/drivers/DRV-10293/violation-summary
+
+### Vehicle compliance
+GET {{baseUrl}}/vehicles/ABC1234/compliance-status
+
+### Wrong endpoint (JSON 404)
+GET {{baseUrl}}/vehicles/ABC1234/compliances-status
+
+### Bad query (JSON 400)
+GET {{baseUrl}}/violations?status=NOPE
+

@@ -4,9 +4,26 @@ const router = express.Router();
 const { violations, auditLogs } = require("../utils/dataStore");
 const { paginate } = require("../utils/pagination");
 const { notFound } = require("../utils/response");
+const {
+  validateOptionalEnum,
+  validateOptionalInt
+} = require("../utils/validate");
 
 router.get("/", (req, res) => {
   const { status, issuance_type, driver_id, plate_number, limit, offset } = req.query;
+
+  if (!validateOptionalInt(res, "limit", limit, { min: 1, max: 100 }).ok) return;
+  if (!validateOptionalInt(res, "offset", offset, { min: 0, max: 1000000 }).ok) return;
+
+  if (
+    !validateOptionalEnum(res, "status", status, ["unpaid", "resolved", "paid"]).ok
+  )
+    return;
+  if (
+    !validateOptionalEnum(res, "issuance_type", issuance_type, ["manual", "digital"])
+      .ok
+  )
+    return;
 
   let results = [...violations];
 
