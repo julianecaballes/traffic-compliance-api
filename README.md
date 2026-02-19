@@ -26,10 +26,6 @@ Example:
 $env:PORT=3001; npm run dev
 ```
 
-## Health
-
-- `GET /health` -> `{ "status": "ok" }`
-
 ## Error format
 
 All errors return JSON:

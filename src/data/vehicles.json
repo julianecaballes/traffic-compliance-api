@@ -4,6 +4,23 @@
     "vehicle_type": "Private",
     "registration_expiry": "2025-08-30",
     "registration_status": "active"
+  },
+  {
+    "plate_number": "XYZ5678",
+    "vehicle_type": "Commercial",
+    "registration_expiry": "2025-06-15",
+    "registration_status": "active"
+  },
+  {
+    "plate_number": "LMN9012",
+    "vehicle_type": "Motorcycle",
+    "registration_expiry": "2024-12-01",
+    "registration_status": "expired"
+  },
+  {
+    "plate_number": "JKL3456",
+    "vehicle_type": "Private",
+    "registration_expiry": "2025-11-20",
+    "registration_status": "active"
   }
 ]
-
