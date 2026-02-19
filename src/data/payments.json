@@ -8,6 +8,36 @@
     "payment_reference": "GCASH-882193",
     "payment_date": "2025-01-21",
     "payment_status": "confirmed"
+  },
+  {
+    "payment_id": "PAY-88922",
+    "violation_id": "VIO-2025-00125",
+    "amount": 2000,
+    "payment_method": "online",
+    "payment_source": "PAYMAYA",
+    "payment_reference": "PAYMAYA-771204",
+    "payment_date": "2025-01-22",
+    "payment_status": "confirmed"
+  },
+  {
+    "payment_id": "PAY-88923",
+    "violation_id": "VIO-2025-00126",
+    "amount": 1000,
+    "payment_method": "over_the_counter",
+    "payment_source": "CITY_HALL_CASHIER",
+    "payment_reference": "CH-556732",
+    "payment_date": "2025-01-23",
+    "payment_status": "pending"
+  },
+  {
+    "payment_id": "PAY-88924",
+    "violation_id": "VIO-2025-00123",
+    "amount": 1800,
+    "payment_method": "online",
+    "payment_source": "GCASH",
+    "payment_reference": "GCASH-993401",
+    "payment_date": "2025-01-24",
+    "payment_status": "confirmed"
   }
 ]
-
+ 

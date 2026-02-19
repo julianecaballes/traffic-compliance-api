@@ -24,6 +24,44 @@
     "location": "Calamba City",
     "issuance_type": "digital",
     "status": "resolved"
+  },
+  {
+    "violation_id": "VIO-2025-00125",
+    "driver_id": "DRV-20411",
+    "vehicle_plate_number": "XYZ5678",
+    "violation_code": "PKG-002",
+    "violation_description": "Illegal parking",
+    "ordinance_reference": "Calamba City Traffic Code",
+    "issuing_unit": "Calamba City Traffic Office",
+    "date_issued": "2025-02-10",
+    "location": "Calamba City",
+    "issuance_type": "manual",
+    "status": "unpaid"
+  },
+  {
+    "violation_id": "VIO-2025-00126",
+    "driver_id": "DRV-30567",
+    "vehicle_plate_number": "LMN9012",
+    "violation_code": "LIC-003",
+    "violation_description": "Driving without valid license",
+    "ordinance_reference": "Calamba City Traffic Code",
+    "issuing_unit": "Calamba City Traffic Office",
+    "date_issued": "2025-02-15",
+    "location": "Calamba City",
+    "issuance_type": "digital",
+    "status": "pending"
+  },
+  {
+    "violation_id": "VIO-2025-00127",
+    "driver_id": "DRV-41892",
+    "vehicle_plate_number": "JKL3456",
+    "violation_code": "REG-005",
+    "violation_description": "Expired vehicle registration",
+    "ordinance_reference": "Calamba City Traffic Code",
+    "issuing_unit": "Calamba City Traffic Office",
+    "date_issued": "2025-02-16",
+    "location": "Calamba City",
+    "issuance_type": "manual",
+    "status": "unpaid"
   }
 ]
-

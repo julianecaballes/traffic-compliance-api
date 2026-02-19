@@ -9,6 +9,56 @@
         "source": "manual_ticket"
       }
     ]
+  },
+  {
+    "violation_id": "VIO-2025-00124",
+    "events": [
+      {
+        "action": "encoded",
+        "performed_by": "TRAFFIC-CLERK-015",
+        "timestamp": "2025-02-14T09:05:21+08:00",
+        "source": "mobile_app"
+      },
+      {
+        "action": "reviewed",
+        "performed_by": "SUPERVISOR-003",
+        "timestamp": "2025-02-14T11:30:10+08:00",
+        "source": "system"
+      }
+    ]
+  },
+  {
+    "violation_id": "VIO-2025-00125",
+    "events": [
+      {
+        "action": "encoded",
+        "performed_by": "TRAFFIC-CLERK-018",
+        "timestamp": "2025-02-15T14:45:33+08:00",
+        "source": "manual_ticket"
+      },
+      {
+        "action": "approved",
+        "performed_by": "SUPERVISOR-002",
+        "timestamp": "2025-02-15T16:10:55+08:00",
+        "source": "system"
+      }
+    ]
+  },
+  {
+    "violation_id": "VIO-2025-00126",
+    "events": [
+      {
+        "action": "encoded",
+        "performed_by": "TRAFFIC-CLERK-022",
+        "timestamp": "2025-02-16T08:20:17+08:00",
+        "source": "mobile_app"
+      },
+      {
+        "action": "flagged",
+        "performed_by": "SYSTEM-AUTO",
+        "timestamp": "2025-02-16T08:21:02+08:00",
+        "source": "auto_validation"
+      }
+    ]
   }
 ]
-
