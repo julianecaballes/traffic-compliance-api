@@ -1,4 +1,4 @@
-function paginate(items, limit = 20, offset = 0) {
+function paginate(items, limit = 1, offset = 0) {
   const l = Math.max(1, parseInt(limit, 10) || 20);
   const o = Math.max(0, parseInt(offset, 10) || 0);
 
